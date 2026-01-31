@@ -20,10 +20,12 @@ public class Start extends javax.swing.JFrame {
     /**
      * Creates new form CategoryPage
      */
-     private static final String TWILIO_SID        = "AC19978ed8e38d58c023e40f4d072106dd";
-    private static final String TWILIO_AUTH_TOKEN = "e557a20fb5235058889bae1fd9b5b5d7";
-    private static final String TWILIO_FROM       = "+19704237216";   // your Twilio number
-    private static final String ADMIN_PHONE       = "+91 99941 24208"; // who to alert
+     // Twilio credentials (placeholders only – real values removed for security)
+private static final String TWILIO_SID        = "YOUR_TWILIO_SID";
+private static final String TWILIO_AUTH_TOKEN = "YOUR_TWILIO_AUTH_TOKEN";
+private static final String TWILIO_FROM       = "YOUR_TWILIO_PHONE";
+private static final String ADMIN_PHONE       = "ADMIN_PHONE_NUMBER";
+
     public Start() {
         initComponents();
          connectToDatabase();
